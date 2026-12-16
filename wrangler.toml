@@ -9,7 +9,7 @@ fallthrough = true
 
 # Set this to the deployed portfolio origin before production deployment.
 [vars]
-ALLOWED_ORIGIN = "http://localhost:4201,http://127.0.0.1:4201,https://yuliakri.github.io,https://julias-page.juliya-krivorotko.workers.dev"
+ALLOWED_ORIGIN = "http://localhost:4201,http://127.0.0.1:4201,https://yuliakri.github.io,https://julias-page.juliya-krivorotko.workers.dev,https://web.juliakri.workers.dev"
 
 # Add production secrets with:
 # npx wrangler secret put DEEPSEEK_API_KEY
